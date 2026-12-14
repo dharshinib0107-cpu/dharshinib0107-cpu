@@ -1,6 +1,6 @@
 <div align="center">
 
-# DHARSHINI B.
+# DHARSHINI B
 
 **Aspiring Software Engineer · CSE Undergraduate**
 
